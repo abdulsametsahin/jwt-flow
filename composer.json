@@ -1,0 +1,16 @@
+{
+    "name": "jwt-flow/auth-system",
+    "description": "Minimal PHP JWT Authentication System with RS256",
+    "require": {
+        "php": ">=7.4",
+        "firebase/php-jwt": "^6.0",
+        "predis/predis": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "AuthServer\\": "auth-server/src/",
+            "Microservice\\": "microservice/src/",
+            "Shared\\": "shared/"
+        }
+    }
+}
